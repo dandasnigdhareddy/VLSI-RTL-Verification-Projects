@@ -1,9 +1,11 @@
+#Half Adder
+##Objective
 #TO design and verify a Half adder using Verilog HDL.
-##INPUTS
+##Inputs
 -A
 -B
-##OUTPUTS
+##Outputs
 -sum
 -carry
-##status
+##Status
 in progress
